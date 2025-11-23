@@ -22,18 +22,14 @@
         </div>
       </div>
 
+      <!-- LISTA DE JUGADORES (NUEVO) -->
       <div class="oponentes">
-        <h2>OPONENTES</h2>
-        <div class="oponentes-grid">
-          <div class="mini-tablero" data-player-slot="0"></div>
-          <div class="mini-tablero" data-player-slot="1"></div>
-          <div class="mini-tablero" data-player-slot="2"></div>
-          <div class="mini-tablero" data-player-slot="3"></div>
-        </div>
+        <h2>JUGADORES</h2>
+        <div id="lista-jugadores" class="lista-jugadores"></div>
       </div>
     </div>
 
-    <!-- TABLERO PRINCIPAL (aquí se renderiza LA TABLA del jugador actual) -->
+    <!-- TABLERO PRINCIPAL -->
     <div class="tablero">
       <div id="cartas" aria-label="Tablero del jugador"></div>
     </div>
@@ -48,7 +44,7 @@
     </div>
   </div>
 
-  <!-- Nota: ya no usamos arrastre del frijol para marcar; dejamos la imagen por estética -->
+  <!-- Frijol decorativo -->
   <div id="frijol" title="Frijol decorativo">
     <img src="imagenes/frijol.png" alt="Frijol" />
   </div>
@@ -62,6 +58,7 @@
   <script src="script.js"></script>
 </body>
 </html>
+
 
 
 
