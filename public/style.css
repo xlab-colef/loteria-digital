@@ -14,7 +14,7 @@ body {
   width: 100%;
 }
 
-/* ===== PANEL IZQUIERDO (mantenido) ===== */
+/* ===== PANEL IZQUIERDO ===== */
 .sidebar-izquierda {
   display: flex;
   flex-direction: column;
@@ -29,7 +29,7 @@ body {
   box-sizing: border-box;
 }
 
-/* Banner style (works for Como Ganar and Oponentes header) */
+/* Banner */
 .banner {
   width: 100%;
   background-color: #1E3A8A;
@@ -38,7 +38,6 @@ body {
   padding: 12px;
   border: 6px solid #E11D48;
   border-radius: 10px;
-  position: relative;
   clip-path: polygon(0 0, 100% 0, 100% 90%, 85% 100%, 15% 100%, 0 90%);
   box-shadow: 0 4px 0 #B91C1C;
 }
@@ -48,12 +47,12 @@ body {
 .reglas { display:flex; justify-content:center; gap:8px; margin-top:8px; }
 .frijol-icono { width:26px; height:26px; }
 
-/* Oponentes block (header & grid combined) */
+/* ===== LISTA DE JUGADORES ===== */
 .oponentes {
   width: 100%;
   text-align: center;
-  margin-top: 6px;
 }
+
 .oponentes h2 {
   margin: 0;
   font-size: 1rem;
@@ -66,52 +65,27 @@ body {
   box-shadow: 0 4px 0 #B91C1C;
 }
 
-/* grid of mini-tableros */
-.oponentes-grid {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 10px;
+#lista-jugadores {
   margin-top: 10px;
-  justify-items: center;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 10px;
+  background: rgba(255,255,255,0.2);
+  border-radius: 8px;
+  backdrop-filter: blur(4px);
 }
 
-/* mini-tablero (2x2) */
-.mini-tablero {
-  width: 78px;
-  height: 78px;
-  background-color: #FBE6A2;
-  border: 2px solid white;
+.jugador-item {
+  padding: 6px 10px;
+  background: rgba(0,0,0,0.4);
   border-radius: 6px;
-  position: relative;
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  grid-template-rows: repeat(2, 1fr);
-  overflow: hidden;
-  box-shadow: inset 0 0 3px rgba(0,0,0,0.12);
-}
-.mini-tablero::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background-image:
-    linear-gradient(to right, rgba(255,255,255,0.6) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(255,255,255,0.6) 1px, transparent 1px);
-  background-size: 40px 40px;
-  pointer-events: none;
+  color: white;
+  font-weight: 600;
+  text-align: center;
 }
 
-/* mini-frijol placed in grid cells */
-.mini-frijol {
-  width: 18px;
-  height: 18px;
-  background-image: url("imagenes/frijol.png");
-  background-size: contain;
-  background-repeat: no-repeat;
-  justify-self: center;
-  align-self: center;
-}
-
-/* ===== TABLERO (CENTRO) ===== */
+/* ===== TABLERO ===== */
 .tablero {
   flex: 1;
   background-color: #FDE8C8;
@@ -121,41 +95,36 @@ body {
   padding: 20px;
 }
 
-/* cartas grid */
 #cartas {
   display: grid;
   grid-template-columns: repeat(4, 140px);
   grid-auto-rows: 180px;
   gap: 16px;
-  justify-content: center;
-  align-items: center;
 }
 
-/* .carta with internal <img> */
 .carta {
   width: 140px;
   height: 180px;
   border-radius: 12px;
   overflow: hidden;
   box-shadow: 0 6px 12px rgba(0,0,0,0.18);
-  position: relative;
   background: #fff;
   display:flex;
   align-items:center;
   justify-content:center;
   cursor: pointer;
+  position: relative;
   transition: transform 0.15s ease;
 }
+
 .carta:hover { transform: translateY(-4px); }
 
 .carta img {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  display: block;
 }
 
-/* marker on selected */
 .carta.marcada::after {
   content: "";
   position: absolute;
@@ -167,7 +136,6 @@ body {
   background-image: url('imagenes/frijol.png');
   background-size: contain;
   background-repeat: no-repeat;
-  pointer-events: none;
   z-index: 5;
 }
 
@@ -180,11 +148,13 @@ body {
   flex-direction: column;
   align-items: center;
   padding: 30px 16px;
-  box-sizing: border-box;
-  position: relative;
 }
 
-.panel-derecho h2 { font-size: 1.2rem; margin-bottom: 10px; text-transform: uppercase; letter-spacing: 1px; }
+.panel-derecho h2 {
+  font-size: 1.2rem;
+  margin-bottom: 12px;
+  text-transform: uppercase;
+}
 
 .carta-actual {
   width: 160px;
@@ -192,42 +162,33 @@ body {
   border-radius: 12px;
   overflow: hidden;
   border: 5px solid #fff;
+  background: white;
   box-shadow: 0 6px 14px rgba(0,0,0,0.25);
-  background: #fff;
-}
-.carta-actual img { width: 100%; height: 100%; object-fit: cover; display:block; }
-
-.loteria-texto {
-  position: absolute;
-  right: -40px;
-  bottom: 20px;
-  transform: rotate(90deg);
-  font-weight: 800;
-  letter-spacing: 5px;
-  opacity: 0.9;
-  font-size: 1.4rem;
-  color: rgba(255,255,255,0.95);
 }
 
-/* ===== FRIJOL ARRASTRABLE ===== */
+.carta-actual img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* FRIJOL ESTÉTICO */
 #frijol {
   position: absolute;
   top: 18px;
   left: 18px;
   width: 52px;
   height: 52px;
-  z-index: 999;
-  cursor: grab;
 }
-#frijol img { width:100%; height:100%; object-fit:contain; display:block; pointer-events:none; }
 
-/* ===== RESPONSIVE ===== */
+/* RESPONSIVE */
 @media (max-width: 1000px) {
   #cartas { grid-template-columns: repeat(4, 110px); grid-auto-rows: 150px; gap: 12px; }
   .carta { width: 110px; height: 150px; }
   .sidebar-izquierda { width: 220px; }
   .panel-derecho { width: 220px; padding: 20px; }
 }
+
 
 
 
