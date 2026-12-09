@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" role="img" aria-label="Bendabuaa - Camarón">
+  <rect width="300" height="400" fill="#F6EFE2"/>
+  <ellipse cx="154" cy="340" rx="76" ry="11" fill="#E3D4BC"/>
+  <!-- Long antennae -->
+  <path d="M206 96 C236 74, 258 58, 272 44" fill="none" stroke="#1F1B18" stroke-width="3" stroke-linecap="round"/>
+  <path d="M210 106 C244 96, 266 86, 280 74" fill="none" stroke="#1F1B18" stroke-width="2.8" stroke-linecap="round"/>
+  <!-- Legs -->
+  <g fill="none" stroke="#1F1B18" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M168 156 L196 174 L190 198"/>
+    <path d="M152 172 L184 190 L180 214"/>
+    <path d="M138 190 L170 208 L166 232"/>
+    <path d="M130 212 L158 228 L156 250"/>
+    <path d="M130 238 L150 250 L146 270"/>
+  </g>
+  <!-- Tail fan -->
+  <path d="M144 300 L184 328 L158 338 L134 310 Z" fill="#9E1B3B" stroke="#1F1B18" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M138 304 L164 342 L134 344 L124 312 Z" fill="#C45A32" stroke="#1F1B18" stroke-width="4" stroke-linejoin="round"/>
+  <!-- Segmented carapace -->
+  <path d="M218 100 C180 86, 134 94, 102 126 C132 140, 152 152, 168 164 C194 146, 212 124, 218 100 Z" fill="#C45A32" stroke="#1F1B18" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M102 126 C72 156, 62 198, 72 240 C98 232, 122 214, 138 192 C132 168, 120 144, 102 126 Z" fill="#D96B43" stroke="#1F1B18" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M72 240 C82 272, 104 298, 132 308 C144 296, 144 278, 132 264 C118 248, 96 238, 72 240 Z" fill="#E07D54" stroke="#1F1B18" stroke-width="4" stroke-linejoin="round"/>
+  <!-- Segment lines -->
+  <path d="M84 160 C104 166, 122 174, 134 186" fill="none" stroke="#1F1B18" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M72 198 C94 198, 114 204, 128 214" fill="none" stroke="#1F1B18" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M78 232 C100 228, 118 232, 130 242" fill="none" stroke="#1F1B18" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M94 268 C112 262, 124 266, 134 274" fill="none" stroke="#1F1B18" stroke-width="3.5" stroke-linecap="round"/>
+  <!-- Highlights & eye -->
+  <path d="M148 110 C168 106, 186 108, 198 114" fill="none" stroke="#F6EFE2" stroke-width="4" stroke-linecap="round" opacity="0.8"/>
+  <circle cx="196" cy="108" r="6" fill="#1F1B18"/>
+  <circle cx="194.5" cy="106.5" r="2" fill="#F6EFE2"/>
+</svg>

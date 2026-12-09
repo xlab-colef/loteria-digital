@@ -1,0 +1,83 @@
+:root {
+  /* Colorimetría inspirada en la cultura zapoteca (Oaxaca) */
+  --surface-canvas: #F6EFE2;      /* Manta cruda / algodón natural */
+  --surface-elevated: #EDE0C8;    /* Arena de valles / palma tejida */
+  --surface-card: #FAF5EC;        /* Papel artesanal limpio */
+  --surface-table: #E6D5B8;       /* Tapete de mesa tejido */
+
+  --ink-primary: #1F1B18;         /* Barro negro de San Bartolo Coyotepec */
+  --ink-secondary: #4A423B;       /* Cantera oscura */
+  --ink-muted: #6C6157;           /* Piedra de Monte Albán */
+
+  --brand-cochineal: #9E1B3B;     /* Grana cochinilla */
+  --brand-cochineal-dark: #78122B;
+  --brand-indigo: #1B3B5F;        /* Añil istmeño */
+  --brand-indigo-dark: #122842;
+
+  --accent-marigold: #E09F2D;     /* Cempasúchil / oro zapoteco */
+  --accent-agave: #2D6A4F;        /* Verde maguey / jadeíta */
+  --accent-terracotta: #C45A32;   /* Barro rojo cocido */
+
+  --border-ink: 2px solid var(--ink-primary);
+  --shadow-tactile: 0 3px 0 var(--ink-primary);
+  --shadow-card: 0 6px 14px rgba(31, 27, 24, 0.14);
+
+  --font-display: "Fraunces", Georgia, serif;
+  --font-sans: "DM Sans", system-ui, -apple-system, sans-serif;
+
+  --radius-card: 10px;
+  --radius-ui: 8px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  min-block-size: 100dvh;
+  background-color: var(--surface-canvas);
+  background-image:
+    radial-gradient(circle at 12% 14%, rgba(224, 159, 45, 0.24) 0%, transparent 42%),
+    radial-gradient(circle at 88% 18%, rgba(196, 90, 50, 0.16) 0%, transparent 38%),
+    radial-gradient(circle at 18% 86%, rgba(45, 106, 79, 0.14) 0%, transparent 40%),
+    radial-gradient(circle at 85% 84%, rgba(158, 27, 59, 0.14) 0%, transparent 42%),
+    linear-gradient(180deg, #FBF4E6 0%, #F5E9D3 100%);
+  color: var(--ink-primary);
+  font-family: var(--font-sans);
+  line-height: 1.45;
+  -webkit-font-smoothing: antialiased;
+}
+
+img {
+  display: block;
+  max-inline-size: 100%;
+}
+
+button,
+input,
+select {
+  font: inherit;
+  color: inherit;
+}
+
+:where(a:any-link, button, input, select, [tabindex]):focus-visible {
+  outline: 3px solid var(--brand-cochineal);
+  outline-offset: 2px;
+}
+
+.visually-hidden:where(:not(:focus-within, :active)) {
+  position: absolute !important;
+  clip-path: inset(50%) !important;
+  overflow: hidden !important;
+  width: 1px !important;
+  height: 1px !important;
+  margin: -1px !important;
+  padding: 0 !important;
+  border: 0 !important;
+  white-space: nowrap !important;
+}

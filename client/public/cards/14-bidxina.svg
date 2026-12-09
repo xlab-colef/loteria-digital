@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" role="img" aria-label="Bidxíña - Venado">
+  <rect width="300" height="400" fill="#F6EFE2"/>
+  <ellipse cx="148" cy="346" rx="84" ry="12" fill="#E3D4BC"/>
+  <!-- Antlers -->
+  <g fill="none" stroke="#1F1B18" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M188 106 C182 76, 174 52, 162 40 M176 74 L156 64 M182 88 L168 92"/>
+    <path d="M204 106 C218 78, 232 54, 244 42 M222 72 L242 66 M212 88 L228 92"/>
+  </g>
+  <!-- Back legs -->
+  <path d="M84 218 L76 286 L82 338 L94 338 L94 284 L104 224 Z" fill="#A6764C" stroke="#1F1B18" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M108 222 L106 284 L112 334 L124 334 L124 282 L130 222 Z" fill="#C49164" stroke="#1F1B18" stroke-width="4" stroke-linejoin="round"/>
+  <!-- Tail -->
+  <path d="M74 188 C58 182, 54 198, 68 212 Z" fill="#EFE6D5" stroke="#1F1B18" stroke-width="3.5" stroke-linejoin="round"/>
+  <!-- Body -->
+  <path d="M72 192 C96 172, 164 172, 194 192 C204 212, 194 240, 164 242 C128 244, 92 238, 72 216 Z" fill="#C49164" stroke="#1F1B18" stroke-width="4" stroke-linejoin="round"/>
+  <!-- Subtle Zapotec diamond band on coat -->
+  <path d="M116 202 L126 192 L136 202 L126 212 Z M142 202 L152 192 L162 202 L152 212 Z" fill="#E09F2D" stroke="#1F1B18" stroke-width="2"/>
+  <!-- Front legs -->
+  <path d="M164 226 L160 286 L154 338 L166 338 L174 284 L182 226 Z" fill="#A6764C" stroke="#1F1B18" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M180 222 L188 286 L192 340 L204 340 L202 282 L196 218 Z" fill="#C49164" stroke="#1F1B18" stroke-width="4" stroke-linejoin="round"/>
+  <!-- Neck & head -->
+  <path d="M168 186 L180 124 L204 128 L196 202 Z" fill="#C49164" stroke="#1F1B18" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M174 114 L154 102 L168 124 Z" fill="#C49164" stroke="#1F1B18" stroke-width="3.5" stroke-linejoin="round"/>
+  <path d="M210 116 L232 102 L218 124 Z" fill="#C49164" stroke="#1F1B18" stroke-width="3.5" stroke-linejoin="round"/>
+  <path d="M174 120 C178 104, 208 104, 214 120 L226 144 C228 152, 216 158, 206 156 L186 152 C174 148, 170 134, 174 120 Z" fill="#C49164" stroke="#1F1B18" stroke-width="4" stroke-linejoin="round"/>
+  <circle cx="220" cy="146" r="4.5" fill="#1F1B18"/>
+  <circle cx="192" cy="128" r="4.5" fill="#1F1B18"/>
+  <circle cx="191" cy="126.5" r="1.5" fill="#F6EFE2"/>
+</svg>

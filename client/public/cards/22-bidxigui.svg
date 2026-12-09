@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" role="img" aria-label="Bidxiguí - Araña">
+  <rect width="300" height="400" fill="#F6EFE2"/>
+  <!-- Delicate web lines behind -->
+  <g stroke="#DFD0B8" stroke-width="2" fill="none">
+    <circle cx="150" cy="196" r="110"/>
+    <circle cx="150" cy="196" r="74"/>
+    <line x1="40" y1="196" x2="260" y2="196"/>
+    <line x1="150" y1="80" x2="150" y2="312"/>
+    <line x1="72" y1="118" x2="228" y2="274"/>
+    <line x1="228" y1="118" x2="72" y2="274"/>
+  </g>
+  <!-- 8 legs -->
+  <g fill="none" stroke="#1F1B18" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M134 212 L84 148 L64 82"/>
+    <path d="M166 212 L216 148 L236 82"/>
+    <path d="M130 224 L68 194 L42 156"/>
+    <path d="M170 224 L232 194 L258 156"/>
+    <path d="M132 236 L74 252 L54 316"/>
+    <path d="M168 236 L226 252 L246 316"/>
+    <path d="M138 244 L106 294 L100 348"/>
+    <path d="M162 244 L194 294 L200 348"/>
+  </g>
+  <!-- Gold leg bands -->
+  <g fill="none" stroke="#E09F2D" stroke-width="2.5" stroke-linecap="round">
+    <path d="M108 178 L92 158 M192 178 L208 158"/>
+    <path d="M98 208 L78 198 M202 208 L222 198"/>
+    <path d="M100 245 L80 250 M200 245 L220 250"/>
+  </g>
+  <!-- Abdomen -->
+  <ellipse cx="150" cy="158" rx="34" ry="48" fill="#1F1B18" stroke="#1F1B18" stroke-width="4"/>
+  <!-- Zapotec geometric gold & cochineal markings on abdomen -->
+  <path d="M150 122 L166 144 L150 166 L134 144 Z" fill="#E09F2D"/>
+  <path d="M150 132 L158 144 L150 156 L142 144 Z" fill="#9E1B3B"/>
+  <circle cx="150" cy="180" r="8" fill="#F6EFE2"/>
+  <!-- Cephalothorax -->
+  <ellipse cx="150" cy="224" rx="22" ry="24" fill="#E09F2D" stroke="#1F1B18" stroke-width="4"/>
+  <!-- Pedipalps -->
+  <path d="M138 244 C132 258, 138 268, 144 264" fill="none" stroke="#1F1B18" stroke-width="4" stroke-linecap="round"/>
+  <path d="M162 244 C168 258, 162 268, 156 264" fill="none" stroke="#1F1B18" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="143" cy="236" r="3" fill="#1F1B18"/>
+  <circle cx="157" cy="236" r="3" fill="#1F1B18"/>
+</svg>

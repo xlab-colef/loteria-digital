@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Ficha de frijol">
+  <defs>
+    <radialGradient id="beanGrad" cx="38%" cy="32%" r="65%">
+      <stop offset="0%" stop-color="#D97A4A"/>
+      <stop offset="55%" stop-color="#9E1B3B"/>
+      <stop offset="100%" stop-color="#4A111D"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="62" cy="68" rx="44" ry="34" transform="rotate(-18 62 68)" fill="rgba(31,27,24,0.28)"/>
+  <path d="M26 74 C14 54, 28 24, 58 20 C88 16, 106 38, 102 64 C98 92, 66 104, 42 94 C34 90, 30 82, 26 74 Z" fill="url(#beanGrad)" stroke="#1F1B18" stroke-width="4.5" stroke-linejoin="round"/>
+  <!-- Hilum / ojo del frijol -->
+  <path d="M44 46 C52 38, 66 36, 74 42 C70 50, 56 54, 44 46 Z" fill="#F6EFE2" stroke="#1F1B18" stroke-width="2.5"/>
+  <!-- Gloss highlight -->
+  <ellipse cx="76" cy="68" rx="14" ry="7" transform="rotate(-24 76 68)" fill="#F6EFE2" opacity="0.32"/>
+</svg>

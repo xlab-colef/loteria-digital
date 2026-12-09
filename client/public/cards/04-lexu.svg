@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" role="img" aria-label="Lexu - Conejo">
+  <rect width="300" height="400" fill="#F6EFE2"/>
+  <ellipse cx="150" cy="316" rx="74" ry="12" fill="#E3D4BC"/>
+  <!-- Tall ears -->
+  <path d="M126 142 C110 86, 118 46, 134 48 C148 50, 148 98, 144 140 Z" fill="#C48A5A" stroke="#1F1B18" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M128 130 C122 92, 125 65, 134 64 C140 66, 140 98, 138 128 Z" fill="#E8B99B"/>
+  <path d="M144 136 C148 80, 166 44, 180 52 C192 60, 178 106, 160 142 Z" fill="#B67648" stroke="#1F1B18" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M150 128 C154 90, 166 66, 174 68 C178 74, 168 104, 158 128 Z" fill="#E8B99B"/>
+  <!-- Fluffy tail -->
+  <circle cx="212" cy="272" r="24" fill="#EFE6D5" stroke="#1F1B18" stroke-width="4"/>
+  <!-- Body -->
+  <path d="M92 288 C86 225, 116 178, 162 184 C205 190, 224 236, 212 284 C204 306, 164 312, 114 310 C96 310, 92 300, 92 288 Z" fill="#C48A5A" stroke="#1F1B18" stroke-width="4" stroke-linejoin="round"/>
+  <!-- Chest & belly highlight -->
+  <path d="M100 264 C98 228, 112 204, 134 204 C132 238, 134 274, 140 302 C114 304, 102 288, 100 264 Z" fill="#EFE6D5"/>
+  <!-- Woodcut fur strokes -->
+  <path d="M152 212 Q166 218 176 212 M156 226 Q172 232 184 226 M162 242 Q178 248 190 242 M148 258 Q166 266 184 260" fill="none" stroke="#1F1B18" stroke-width="2.2" stroke-linecap="round" opacity="0.65"/>
+  <!-- Hind leg -->
+  <path d="M156 262 C176 250, 200 262, 198 286 C196 302, 178 308, 150 308 C142 308, 140 300, 150 296 L166 294 C156 286, 146 270, 156 262 Z" fill="#B67648" stroke="#1F1B18" stroke-width="4" stroke-linejoin="round"/>
+  <!-- Front paws -->
+  <path d="M114 252 L110 306 C110 311, 126 312, 128 304 L130 256" fill="#C48A5A" stroke="#1F1B18" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M98 305 C96 300, 112 298, 118 306 C116 312, 100 312, 98 305 Z" fill="#EFE6D5" stroke="#1F1B18" stroke-width="3.5"/>
+  <!-- Head -->
+  <path d="M84 176 C84 146, 112 130, 142 134 C168 138, 178 164, 166 190 C156 208, 126 210, 102 204 C88 200, 84 188, 84 176 Z" fill="#C48A5A" stroke="#1F1B18" stroke-width="4" stroke-linejoin="round"/>
+  <!-- Nose, eye, whiskers -->
+  <circle cx="118" cy="164" r="7" fill="#1F1B18"/>
+  <circle cx="116" cy="162" r="2.2" fill="#F6EFE2"/>
+  <path d="M84 180 C88 176, 94 178, 92 184 C88 186, 84 184, 84 180 Z" fill="#9E1B3B" stroke="#1F1B18" stroke-width="2.5"/>
+  <path d="M84 188 L62 184 M85 192 L60 194 M86 196 L66 204" stroke="#1F1B18" stroke-width="2" stroke-linecap="round"/>
+</svg>

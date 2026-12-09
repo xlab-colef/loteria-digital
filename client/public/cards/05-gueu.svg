@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" role="img" aria-label="Gueu' - Coyote">
+  <rect width="300" height="400" fill="#F6EFE2"/>
+  <ellipse cx="152" cy="332" rx="88" ry="12" fill="#E3D4BC"/>
+  <!-- Bushy tail -->
+  <path d="M204 202 C240 218, 248 268, 224 298 C214 310, 200 296, 200 272 C200 248, 198 228, 192 214 Z" fill="#B58454" stroke="#1F1B18" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M222 276 C228 286, 226 298, 218 302 C210 298, 206 286, 212 276 Z" fill="#1F1B18"/>
+  <!-- Back legs -->
+  <path d="M188 214 L204 268 L196 322 L212 324 L220 264 L208 206 Z" fill="#A67446" stroke="#1F1B18" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M166 218 L176 270 L170 318 L184 320 L190 266 L184 214 Z" fill="#C89B6E" stroke="#1F1B18" stroke-width="4" stroke-linejoin="round"/>
+  <!-- Body -->
+  <path d="M84 186 C106 160, 168 158, 208 186 C220 198, 214 232, 184 238 C148 246, 114 244, 88 232 Z" fill="#C89B6E" stroke="#1F1B18" stroke-width="4" stroke-linejoin="round"/>
+  <!-- Woodcut fur ruff & hatching -->
+  <path d="M126 178 Q144 184 162 178 M134 192 Q154 198 174 192 M142 206 Q164 212 184 206" fill="none" stroke="#1F1B18" stroke-width="2.4" stroke-linecap="round" opacity="0.6"/>
+  <!-- Front legs -->
+  <path d="M106 226 L104 324 L120 324 L126 232 Z" fill="#C89B6E" stroke="#1F1B18" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M130 226 L132 326 L148 326 L148 230 Z" fill="#E3C49F" stroke="#1F1B18" stroke-width="4" stroke-linejoin="round"/>
+  <!-- Chest ruff -->
+  <path d="M78 168 C74 196, 86 228, 112 238 C134 238, 146 212, 138 178 Z" fill="#EFE6D5" stroke="#1F1B18" stroke-width="4" stroke-linejoin="round"/>
+  <!-- Ears -->
+  <path d="M80 120 L74 68 L104 102 Z" fill="#C45A32" stroke="#1F1B18" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M84 114 L80 82 L98 104 Z" fill="#EFE6D5"/>
+  <path d="M114 104 L132 64 L136 114 Z" fill="#C45A32" stroke="#1F1B18" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M118 106 L130 78 L132 110 Z" fill="#EFE6D5"/>
+  <!-- Head & muzzle -->
+  <path d="M74 128 C78 102, 118 98, 136 118 C144 134, 136 158, 114 168 C94 176, 72 162, 62 150 C58 144, 66 134, 74 128 Z" fill="#C89B6E" stroke="#1F1B18" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M62 150 C76 144, 92 146, 102 156 C94 168, 74 166, 62 150 Z" fill="#EFE6D5"/>
+  <circle cx="64" cy="146" r="5" fill="#1F1B18"/>
+  <!-- Amber eyes -->
+  <ellipse cx="94" cy="128" rx="6" ry="4.5" fill="#E09F2D" stroke="#1F1B18" stroke-width="2.5"/>
+  <circle cx="94" cy="128" r="2.2" fill="#1F1B18"/>
+  <ellipse cx="118" cy="128" rx="6" ry="4.5" fill="#E09F2D" stroke="#1F1B18" stroke-width="2.5"/>
+  <circle cx="118" cy="128" r="2.2" fill="#1F1B18"/>
+</svg>
