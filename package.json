@@ -11,12 +11,16 @@
   "scripts": {
     "dev": "concurrently -n server,client -c blue,magenta \"npm run dev -w server\" \"npm run dev -w client\"",
     "build": "npm run build -w @loteria/shared && npm run build -w client && npm run build -w server",
+    "postinstall": "npm run build",
+    "prestart": "node -e \"const fs=require('fs'),cp=require('child_process'); if(!fs.existsSync('server/dist/index.js')||!fs.existsSync('client/dist/index.html')) cp.execSync('npm run build',{stdio:'inherit'})\"",
     "test": "vitest run",
     "start": "npm run start -w server"
   },
+  "dependencies": {
+    "typescript": "^5.7.3"
+  },
   "devDependencies": {
     "concurrently": "^9.1.2",
-    "typescript": "^5.7.3",
     "vitest": "^3.0.5"
   }
 }
