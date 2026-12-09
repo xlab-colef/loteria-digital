@@ -131,7 +131,7 @@ const isEntrypoint =
 if (isEntrypoint) {
   const PORT = Number(process.env.PORT || 4567);
   const { httpServer } = createLoteriaServer();
-  httpServer.listen(PORT, () => {
-    console.log(`Lotería Zapoteca escuchando en http://localhost:${PORT}`);
+  httpServer.listen(PORT, "0.0.0.0", () => {
+    console.log(`Lotería Zapoteca escuchando en http://0.0.0.0:${PORT}`);
   });
 }
