@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" role="img" aria-label="Bisiá - Águila">
+  <rect width="300" height="400" fill="#F6EFE2"/>
+  <ellipse cx="152" cy="342" rx="76" ry="12" fill="#E3D4BC"/>
+  <!-- Tail feathers -->
+  <path d="M174 232 L248 286 L236 300 L166 254 Z" fill="#5E3A24" stroke="#1F1B18" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M166 244 L230 304 L214 312 L156 262 Z" fill="#7A4B2E" stroke="#1F1B18" stroke-width="4" stroke-linejoin="round"/>
+  <!-- Legs & talons -->
+  <path d="M126 246 L112 294 L126 296 L142 252 Z" fill="#7A4B2E" stroke="#1F1B18" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M112 294 L94 314 M118 296 L112 322 M124 296 L134 316" fill="none" stroke="#E09F2D" stroke-width="5" stroke-linecap="round"/>
+  <path d="M112 294 L94 314 M118 296 L112 322 M124 296 L134 316" fill="none" stroke="#1F1B18" stroke-width="2" stroke-linecap="round"/>
+  <!-- Body & folded wing -->
+  <path d="M98 156 C98 118, 128 106, 152 126 C188 154, 210 202, 186 248 C166 276, 120 272, 102 238 C88 212, 96 178, 98 156 Z" fill="#7A4B2E" stroke="#1F1B18" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M132 146 C172 168, 214 218, 224 268 C194 262, 154 238, 134 202 C126 182, 124 162, 132 146 Z" fill="#5E3A24" stroke="#1F1B18" stroke-width="4" stroke-linejoin="round"/>
+  <!-- Woodcut feather scallops -->
+  <path d="M144 172 Q158 182 168 176 M154 192 Q170 202 182 196 M166 214 Q182 224 196 218" fill="none" stroke="#E09F2D" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Head & hooked beak -->
+  <path d="M98 112 C98 84, 124 72, 148 82 C164 90, 168 116, 152 132 C136 144, 104 140, 98 112 Z" fill="#8C5938" stroke="#1F1B18" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M148 88 C168 88, 176 98, 170 112 C164 106, 156 106, 146 106 Z" fill="#E09F2D" stroke="#1F1B18" stroke-width="3.5" stroke-linejoin="round"/>
+  <circle cx="132" cy="98" r="5" fill="#1F1B18"/>
+  <circle cx="130.5" cy="96.5" r="1.8" fill="#F6EFE2"/>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" role="img" aria-label="Biulú - Colibrí">
+  <rect width="300" height="400" fill="#F6EFE2"/>
+  <ellipse cx="144" cy="322" rx="68" ry="10" fill="#E3D4BC"/>
+  <!-- Far wing -->
+  <path d="M138 176 C126 120, 146 68, 172 60 C178 96, 166 138, 152 174 Z" fill="#1B3B5F" stroke="#1F1B18" stroke-width="4" stroke-linejoin="round"/>
+  <!-- Tail feathers -->
+  <path d="M108 242 L56 296 L74 304 L118 254 Z" fill="#1B3B5F" stroke="#1F1B18" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M114 248 L74 312 L94 314 L126 258 Z" fill="#2D6A4F" stroke="#1F1B18" stroke-width="4" stroke-linejoin="round"/>
+  <!-- Near wing -->
+  <path d="M130 184 C88 122, 64 76, 86 58 C114 78, 136 128, 148 178 Z" fill="#2D6A4F" stroke="#1F1B18" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M90 78 L128 148 M102 90 L134 156 M114 106 L140 164" stroke="#E09F2D" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Beak -->
+  <path d="M192 146 L268 158 L190 156 Z" fill="#E09F2D" stroke="#1F1B18" stroke-width="3.5" stroke-linejoin="round"/>
+  <!-- Body -->
+  <path d="M148 164 C166 134, 192 132, 198 152 C202 172, 184 218, 148 252 C126 268, 102 258, 108 232 C114 202, 134 182, 148 164 Z" fill="#2D6A4F" stroke="#1F1B18" stroke-width="4" stroke-linejoin="round"/>
+  <!-- Iridescent throat -->
+  <path d="M168 154 C182 148, 194 154, 192 170 C186 186, 172 194, 160 184 C156 174, 160 160, 168 154 Z" fill="#1B3B5F" stroke="#1F1B18" stroke-width="3"/>
+  <!-- Breast highlight -->
+  <path d="M148 192 C164 188, 174 206, 160 232 C146 250, 126 250, 124 232 C124 214, 136 194, 148 192 Z" fill="#9FD3B8" opacity="0.8"/>
+  <!-- Eye -->
+  <circle cx="178" cy="148" r="5.5" fill="#1F1B18"/>
+  <circle cx="176.5" cy="146.5" r="2" fill="#F6EFE2"/>
+</svg>
